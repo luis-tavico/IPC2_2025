@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuracion>
+  <listaDrones>
+    <dron id="1" nombre="DR01"/>
+    <dron id="2" nombre="DR02"/>
+    <dron id="3" nombre="DR03"/>
+    <dron id="4" nombre="DR04"/>
+    <dron id="5" nombre="DR05"/>
+  </listaDrones>
+  <listaInvernaderos>
+    <invernadero nombre="Invernadero Central Guatemala">
+      <numeroHileras>5</numeroHileras>
+      <plantasXhilera>6</plantasXhilera>
+      <listaPlantas>
+        <!-- Hilera 1 -->
+        <planta hilera="1" posicion="1" litrosAgua="2" gramosFertilizante="150">tomate cherry</planta>
+        <planta hilera="1" posicion="2" litrosAgua="2" gramosFertilizante="150">tomate cherry</planta>
+        <planta hilera="1" posicion="3" litrosAgua="1" gramosFertilizante="100">lechuga romana</planta>
+        <planta hilera="1" posicion="4" litrosAgua="1" gramosFertilizante="100">lechuga romana</planta>
+        <planta hilera="1" posicion="5" litrosAgua="3" gramosFertilizante="200">pepino</planta>
+        <planta hilera="1" posicion="6" litrosAgua="3" gramosFertilizante="200">pepino</planta>
+        <!-- Hilera 2 -->
+        <planta hilera="2" posicion="1" litrosAgua="2" gramosFertilizante="180">pimiento rojo</planta>
+        <planta hilera="2" posicion="2" litrosAgua="2" gramosFertilizante="180">pimiento rojo</planta>
+        <planta hilera="2" posicion="3" litrosAgua="1" gramosFertilizante="120">espinaca</planta>
+        <planta hilera="2" posicion="4" litrosAgua="1" gramosFertilizante="120">espinaca</planta>
+        <planta hilera="2" posicion="5" litrosAgua="2" gramosFertilizante="160">calabacín</planta>
+        <planta hilera="2" posicion="6" litrosAgua="2" gramosFertilizante="160">calabacín</planta>
+        <!-- Hilera 3 -->
+        <planta hilera="3" posicion="1" litrosAgua="1" gramosFertilizante="100">albahaca</planta>
+        <planta hilera="3" posicion="2" litrosAgua="1" gramosFertilizante="100">albahaca</planta>
+        <planta hilera="3" posicion="3" litrosAgua="2" gramosFertilizante="140">berenjena</planta>
+        <planta hilera="3" posicion="4" litrosAgua="2" gramosFertilizante="140">berenjena</planta>
+        <planta hilera="3" posicion="5" litrosAgua="1" gramosFertilizante="110">perejil</planta>
+        <planta hilera="3" posicion="6" litrosAgua="1" gramosFertilizante="110">perejil</planta>
+        <!-- Hilera 4 -->
+        <planta hilera="4" posicion="1" litrosAgua="3" gramosFertilizante="220">tomate grande</planta>
+        <planta hilera="4" posicion="2" litrosAgua="3" gramosFertilizante="220">tomate grande</planta>
+        <planta hilera="4" posicion="3" litrosAgua="2" gramosFertilizante="170">brócoli</planta>
+        <planta hilera="4" posicion="4" litrosAgua="2" gramosFertilizante="170">brócoli</planta>
+        <planta hilera="4" posicion="5" litrosAgua="1" gramosFertilizante="130">cilantro</planta>
+        <planta hilera="4" posicion="6" litrosAgua="1" gramosFertilizante="130">cilantro</planta>
+        <!-- Hilera 5 -->
+        <planta hilera="5" posicion="1" litrosAgua="2" gramosFertilizante="190">pimiento verde</planta>
+        <planta hilera="5" posicion="2" litrosAgua="2" gramosFertilizante="190">pimiento verde</planta>
+        <planta hilera="5" posicion="3" litrosAgua="3" gramosFertilizante="250">sandía mini</planta>
+        <planta hilera="5" posicion="4" litrosAgua="3" gramosFertilizante="250">sandía mini</planta>
+        <planta hilera="5" posicion="5" litrosAgua="1" gramosFertilizante="80">rábano</planta>
+        <planta hilera="5" posicion="6" litrosAgua="1" gramosFertilizante="80">rábano</planta>
+      </listaPlantas>
+      <asignacionDrones>
+        <dron id="1" hilera="1"/>
+        <dron id="2" hilera="2"/>
+        <dron id="3" hilera="3"/>
+        <dron id="4" hilera="4"/>
+        <dron id="5" hilera="5"/>
+      </asignacionDrones>
+      <planesRiego>
+        <plan nombre="Plan Intensivo Mañana">H1-P1, H2-P3, H4-P1, H3-P2, H5-P5, H1-P4, H3-P6, H2-P1, H4-P4, H5-P2, H1-P6, H2-P5, H3-P1, H4-P6, H5-P3</plan>
+        <plan nombre="Plan Vespertino">H5-P1, H3-P3, H1-P2, H4-P2, H2-P4, H5-P6, H1-P5, H3-P4, H2-P6, H4-P3, H1-P3, H5-P4</plan>
+      </planesRiego>
+    </invernadero>
+    <invernadero nombre="Invernadero Norte Petén">
+      <numeroHileras>3</numeroHileras>
+      <plantasXhilera>4</plantasXhilera>
+      <listaPlantas>
+        <!-- Hilera 1 -->
+        <planta hilera="1" posicion="1" litrosAgua="2" gramosFertilizante="180">chile jalapeño</planta>
+        <planta hilera="1" posicion="2" litrosAgua="2" gramosFertilizante="180">chile jalapeño</planta>
+        <planta hilera="1" posicion="3" litrosAgua="3" gramosFertilizante="250">melón</planta>
+        <planta hilera="1" posicion="4" litrosAgua="3" gramosFertilizante="250">melón</planta>
+        <!-- Hilera 2 -->
+        <planta hilera="2" posicion="1" litrosAgua="1" gramosFertilizante="120">orégano</planta>
+        <planta hilera="2" posicion="2" litrosAgua="1" gramosFertilizante="120">orégano</planta>
+        <planta hilera="2" posicion="3" litrosAgua="2" gramosFertilizante="200">okra</planta>
+        <planta hilera="2" posicion="4" litrosAgua="2" gramosFertilizante="200">okra</planta>
+        <!-- Hilera 3 -->
+        <planta hilera="3" posicion="1" litrosAgua="2" gramosFertilizante="160">apio</planta>
+        <planta hilera="3" posicion="2" litrosAgua="2" gramosFertilizante="160">apio</planta>
+        <planta hilera="3" posicion="3" litrosAgua="1" gramosFertilizante="100">cebollino</planta>
+        <planta hilera="3" posicion="4" litrosAgua="1" gramosFertilizante="100">cebollino</planta>
+      </listaPlantas>
+      <asignacionDrones>
+        <dron id="1" hilera="1"/>
+        <dron id="2" hilera="2"/>
+        <dron id="3" hilera="3"/>
+      </asignacionDrones>
+      <planesRiego>
+        <plan nombre="Riego Tropical">H1-P1, H3-P2, H2-P4, H1-P3, H3-P1, H2-P2, H1-P4, H3-P4, H2-P1, H3-P3</plan>
+      </planesRiego>
+    </invernadero>
+  </listaInvernaderos>
+</configuracion>

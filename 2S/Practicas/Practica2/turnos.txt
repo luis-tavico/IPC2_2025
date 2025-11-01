@@ -1,0 +1,14 @@
+digraph TURNOS {
+            graph [label="COLA DE TURNOS MEDICOS"
+                labelloc="t"
+                fontname="Helvetica,Arial,sans-serif"
+                fontsize=16]
+            node [fontname="Helvetica,Arial,sans-serif"
+                shape=record
+                style=filled
+                fillcolor=lightblue
+                width=8]
+            edge [dir="none"]
+            posicion1[label = <{<b>Turno #1</b> |Paciente: Selvin<br align="center"/>Edad: 18 anios<br align="center"/>|Especialidad: Medicina General<br align="center"/>Tiempo de atencion: 10 min<br align="center"/>|Tiempo total estimado: 10 min<br align="center"/>Tiempo en cola: 0 min<br align="center"/>}>]
+            posicion1
+}

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<camposAgricolas>
+    <campo id="01" nombre="Campo agrícola 01">
+        <estacionesBase>
+            <estacion id="e01" nombre="Estacion 01"/>
+            <estacion id="e02" nombre="Estacion 02"/>
+            <estacion id="e03" nombre="Estacion 03"/>
+            <estacion id="e04" nombre="Estacion 04"/>
+            <estacion id="e05" nombre="Estacion 05"/>
+            <estacion id="e06" nombre="Estacion 06"/>
+            <estacion id="e07" nombre="Estacion 07"/>
+            <estacion id="e08" nombre="Estacion 08"/>
+            <estacion id="e09" nombre="Estacion 09"/>
+            <estacion id="e10" nombre="Estacion 10"/>
+        </estacionesBase>
+        <sensoresSuelo>
+            <sensorS id="s01" nombre="Sensor S01">
+                <frecuencia idEstacion="e01">100</frecuencia>
+                <frecuencia idEstacion="e02">410</frecuencia>
+                <frecuencia idEstacion="e03">210</frecuencia>
+                <frecuencia idEstacion="e04">200</frecuencia>
+                <frecuencia idEstacion="e05">340</frecuencia>
+                <frecuencia idEstacion="e06">310</frecuencia>
+                <frecuencia idEstacion="e07">150</frecuencia>
+                <frecuencia idEstacion="e08">700</frecuencia>
+                <frecuencia idEstacion="e09">280</frecuencia>
+                <frecuencia idEstacion="e10">450</frecuencia>
+            </sensorS>
+            <sensorS id="s02" nombre="Sensor S02">
+                <frecuencia idEstacion="e01">425</frecuencia>
+                <frecuencia idEstacion="e04">775</frecuencia>
+                <frecuencia idEstacion="e08">300</frecuencia>
+            </sensorS>
+            <sensorS id="s03" nombre="Sensor S03">
+                <frecuencia idEstacion="e03">150</frecuencia>
+                <frecuencia idEstacion="e05">150</frecuencia>
+                <frecuencia idEstacion="e07">200</frecuencia>
+                <frecuencia idEstacion="e10">100</frecuencia>
+            </sensorS>
+            <sensorS id="s04" nombre="Sensor S04">
+                <frecuencia idEstacion="e02">520</frecuencia>
+                <frecuencia idEstacion="e06">280</frecuencia>
+                <frecuencia idEstacion="e09">100</frecuencia>
+
+            </sensorS>
+            <sensorS id="s05" nombre="Sensor S05">
+                <frecuencia idEstacion="e03">250</frecuencia>
+                <frecuencia idEstacion="e05">440</frecuencia>
+                <frecuencia idEstacion="e07">110</frecuencia>
+                <frecuencia idEstacion="e10">300</frecuencia>
+            </sensorS>
+            <sensorS id="s06" nombre="Sensor S06"/>
+            <sensorS id="s07" nombre="Sensor S07">
+                <frecuencia idEstacion="e01">615</frecuencia>
+                <frecuencia idEstacion="e02">870</frecuencia>
+                <frecuencia idEstacion="e03">750</frecuencia>
+                <frecuencia idEstacion="e04">400</frecuencia>
+                <frecuencia idEstacion="e05">150</frecuencia>
+                <frecuencia idEstacion="e06">130</frecuencia>
+                <frecuencia idEstacion="e07">300</frecuencia>
+                <frecuencia idEstacion="e08">445</frecuencia>
+                <frecuencia idEstacion="e09">500</frecuencia>
+                <frecuencia idEstacion="e10">500</frecuencia>
+            </sensorS>
+            <sensorS id="s08" nombre="Sensor S08">
+                <frecuencia idEstacion="e01">840</frecuencia>
+                <frecuencia idEstacion="e04">310</frecuencia>
+                <frecuencia idEstacion="e08">250</frecuencia>
+            </sensorS>
+            <sensorS id="s09" nombre="Sensor S09">
+                <frecuencia idEstacion="e03">300</frecuencia>
+                <frecuencia idEstacion="e05">100</frecuencia>
+                <frecuencia idEstacion="e07">600</frecuencia>
+                <frecuencia idEstacion="e10">300</frecuencia>
+            </sensorS>
+            <sensorS id="s10" nombre="Sensor S10">
+                <frecuencia idEstacion="e01">360</frecuencia>
+                <frecuencia idEstacion="e02">650</frecuencia>
+                <frecuencia idEstacion="e04">210</frecuencia>
+                <frecuencia idEstacion="e06">700</frecuencia>
+                <frecuencia idEstacion="e08">130</frecuencia>
+                <frecuencia idEstacion="e09">650</frecuencia>
+            </sensorS>
+        </sensoresSuelo>
+        <sensoresCultivo>
+            <sensorT id="t01" nombre="Sensor T01">
+                <frecuencia idEstacion="e01">100</frecuencia>
+                <frecuencia idEstacion="e02">700</frecuencia>
+                <frecuencia idEstacion="e03">300</frecuencia>
+                <frecuencia idEstacion="e04">400</frecuencia>
+                <frecuencia idEstacion="e05">500</frecuencia>
+                <frecuencia idEstacion="e06">400</frecuencia>
+                <frecuencia idEstacion="e07">150</frecuencia>
+                <frecuencia idEstacion="e08">700</frecuencia>
+                <frecuencia idEstacion="e09">600</frecuencia>
+                <frecuencia idEstacion="e10">300</frecuencia>
+            </sensorT>
+        </sensoresCultivo>
+    </campo>
+</camposAgricolas>
